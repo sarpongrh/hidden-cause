@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the essay.
+title: Hidden Cause
+type: software
+authors:
+  - family-names: Sarpong
+    given-names: Richard
+license: MIT
+repository-code: https://github.com/sarpongrh/hidden-cause
+preferred-citation:
+  type: article
+  title: The Causal Effect That Wasn't There
+  authors:
+    - family-names: Sarpong
+      given-names: Richard
+  journal: richardsarpong.com
+  year: 2026
+  month: 7
+  notes: Updated Dec 2026
+  url: https://richardsarpong.com/writing/can-llms-make-scientific-discoveries/

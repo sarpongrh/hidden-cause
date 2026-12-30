@@ -1,0 +1,17 @@
+[project]
+name = "hidden-cause"
+version = "1.0.0"
+description = "How an analysis can find a causal effect that is not there"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = ["matplotlib>=3.10", "numpy>=2.1"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
